@@ -1,0 +1,8 @@
+```python
+import random
+
+options = ["A", "B", "C", "D"]
+answer = random.choice(options)
+
+print("The answer is: " + answer)
+```
